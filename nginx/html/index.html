@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NGINX em Sistemas Distribuidos</title>
+    <style>
+      body { font-family: Arial, sans-serif; margin: 40px; line-height: 1.5; color: #1f2937; }
+      code { background: #f3f4f6; padding: 2px 6px; border-radius: 4px; }
+      li { margin-bottom: 8px; }
+    </style>
+  </head>
+  <body>
+    <h1>NGINX em Sistemas Distribuidos</h1>
+    <p>Este ambiente demonstra proxy reverso, balanceamento de carga, tolerancia a falhas, cache e rate limiting.</p>
+    <ul>
+      <li><code>/balance/</code>: balanceamento entre app1, app2 e app3</li>
+      <li><code>/api/info</code>: proxy reverso para o servico de API</li>
+      <li><code>/auth/info</code>: proxy reverso para o servico de autenticacao</li>
+      <li><code>/cached/</code>: cache de uma resposta lenta</li>
+      <li><code>/limited/</code>: limite de requisicoes por cliente</li>
+    </ul>
+  </body>
+</html>
